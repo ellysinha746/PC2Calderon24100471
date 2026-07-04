@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243202900041",
+    "project_id": "pc2calderonconversor",
+    "storage_bucket": "pc2calderonconversor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243202900041:android:9f5a74f6f0d1fb45ea3f98",
+        "android_client_info": {
+          "package_name": "com.example.pc2calderon24100471"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRufAaLLnQJZJmiRQt4IBrRAP_HWNOU84"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
